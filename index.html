@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💸 Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💸 Currency Converter</h1>
+
+        <label for="amount">Enter Amount:</label>
+        <input type="number" id="amount" placeholder="0.00">
+
+        <label for="currency">Convert:</label>
+        <select id="currency">
+            <option value="GHS_TO_USD">GH₵ → $</option>
+            <option value="USD_TO_GHS">$ → GH₵</option>
+        </select>
+
+        <button id="convertBtn">Convert</button>
+
+        <h2>Result: <span id="result">0.00</span></h2>
+
+        <h3>Conversion History:</h3>
+        <ul id="history"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
